@@ -12,7 +12,29 @@ npx skills add anmolpal-ai/docs-agent
 
 Choose the assistants and installation scope when prompted. To make the skill available across projects, add `-g`. To preview the available skills without installing, add `--list`. Start a new assistant session if needed.
 
-## Try it
+## How to use
+
+Open your project in your AI assistant and enter the matching prompt in chat.
+
+### Codex
+
+```text
+$project-docs Update documentation based on my current changes.
+```
+
+### Claude Code
+
+```text
+/project-docs Generate complete project documentation.
+```
+
+### Antigravity
+
+```text
+Use project-docs to generate a KT guide for new developers.
+```
+
+### More examples
 
 | Assistant | Example request |
 | --- | --- |
